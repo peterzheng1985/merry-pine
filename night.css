@@ -22,6 +22,8 @@ button,a{color:inherit;appearance:none;font:inherit;outline-offset:1px;backgroun
 #tools svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;filter:drop-shadow(0 1px 2px #030907)}
 #tools>button:is([aria-pressed=true],[aria-expanded=true],:focus-visible){opacity:1;color:#ffdc91}
 #sound[aria-pressed=true] svg{filter:drop-shadow(0 0 5px #ffbd4e99)}
+#sound[aria-busy=true] svg{animation:waitsound 1s ease-in-out infinite alternate}
+@keyframes waitsound{from{opacity:.42}to{opacity:1}}
 #fullscreen[aria-pressed=true] path:first-child,#fullscreen[aria-pressed=false] path:last-child{display:none}
 @media(hover:hover){#tools>button:hover,.choices>*:hover{opacity:1;color:#fff8e9}}
 .choices{position:absolute;top:100%;right:0;padding:7px 16px;min-width:142px;border:1px solid #f7d9a621;border-radius:15px;background:#061610f2;box-shadow:0 4px 34px #0006;font:14px/1.6 var(--song)}
